@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A Page of Love and Emotions</title>
+</head>
+<body>
+
+    <h2>Enter Password</h2>
+
+    <input type="password" id="password" placeholder="Enter password">
+    <br><br>
+
+    <button onclick="checkPassword()">Submit</button>
+
+    <p id="message"></p>
+
+    <!-- Content is hidden at first -->
+    <div id="content" style="display:none;">
+        <hr>
+        <h2>Dear Sumit</h2>
+        <p>
+          
+               There is something important i've wanted to express
+ ...and i think so marathi madhun me maze feelings chan express karu shakte. the reason behind to make this webpage (tula pn mahit ahe) 
+hya ghosti me tula face to face pn bolli ahe pn atta prt egda...khar sangu?..tula he kiti khar vatel i don't know pn jevva pasun tu mazya 
+life madhi aaly na tevva pasun khup chan vattay maza bf mhanun nahi tr as a friend mhanun pn.. bar zal me enginnering sodun ekte aale
+nahi tr aapli bhet hya janmat tari zali nasti and i think hya reason mulech me tasa tya time la decision ghetla asava actually ha decision ghyanya
+sathi pn mala ganpati bappa nich help keliy so thank to bappa jyanni aapli bhet karun deli.. life madhi asa ekch decision ahe jo me correct
+ghetlay ass mala vatt other wise u know ki me kuthe ani kashi chukliy....okk forget this...mala nahi mahiti pudhe jaun aplyala kiti ani kontya kontya problem 
+la face karaych ahe but me taray ahe fakt mala tuzi sath haviy ...mala tu hava ahes yarr mazya life chya end pryant..me kontya other person soabt mazi
+life nahi kadhu shakt...tuzya etak prem,care,protect mala konich karu shakt nhi..Ani tuzya hyach nature ni me tuzya premat padliy even konti pn mulgi
+padel mhanun mala khup jealousy hote jevva tu other girls shi bolto jealousy peksha pn bhiti vatti ki tu mala sodun gelas trr..tuzya vr trust ahe tevdha
+pn porrin vr nahi ani mala he pn mahit ahe tu tashya mulinshi nahi jast bolt..pn tari pn mala vatt sorry me hyat kahi karu shakt nahi..kadhi kadhitr
+mala ass vatt me over passessive hote..pn ky karu premch titk karte tuzya vr..but ha hya saglayt me tuzya kadun tuz freedom nahi gheanr..ani maza
+to hakka pn nahi ahe...bass mala sodun jau nakos please..with all my care and warm thoughts i stop here..I LOVE YOU SO MUCH     </p>
+    </div>
+
+    <script>
+        function checkPassword() {
+            var userPassword = document.getElementById("password").value;
+            var correctPassword = "08/01/2025";
+
+            if (userPassword === correctPassword) {
+                document.getElementById("message").innerHTML = "✅ Password correct";
+                document.getElementById("content").style.display = "block";
+            } else {
+                document.getElementById("message").innerHTML = "❌ Wrong password";
+            }
+        }
+    </script>
+
+</body>
+</html>
